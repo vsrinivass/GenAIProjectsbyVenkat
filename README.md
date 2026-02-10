@@ -1,0 +1,2 @@
+# GenAIProjectsbyVenkat
+Sample GenAI Projects
